@@ -377,7 +377,7 @@
                     <h3 class="product-name">Nissi <span>SMS</span></h3>
                     <p class="product-desc">
                         Connect with your customers in real-time through fast, reliable, and affordable Bulk SMS —
-                        powered by trusted partners Arkesel and Npontu. Your messages are delivered instantly, securely,
+                        powered by trusted telco partners. Your messages are delivered instantly, securely,
                         and tracked end-to-end.
                     </p>
                     <ul class="product-features">

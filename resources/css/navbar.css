@@ -138,6 +138,25 @@ nav.scrolled {
     transform: translateX(0);
 }
 
+/* ─── BRAND LOGO ──────────────────── */
+.nav-logo-link {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.nav-logo-img {
+    display: block;
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile drawer logo */
+.mobile-logo {
+    width: 155px;
+}
+
 /* Drawer header row */
 .nav-drawer-header {
     display: flex;

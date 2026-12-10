@@ -89,7 +89,7 @@
                             stroke-width="1" />
                         <line x1="4" y1="30" x2="36" y2="30" stroke="rgba(37,99,235,0.3)"
                             stroke-width="1" />
-                        <path d="M15" y1="36" x2="25" y2="36" stroke="rgba(37,99,235,0.5)"
+                        <line x1="15" y1="36" x2="25" y2="36" stroke="rgba(37,99,235,0.5)"
                             stroke-width="1.5" stroke-linecap="round" />
                         <path d="M13 19 L17 23 L25 15" stroke="rgba(37,99,235,0.9)" stroke-width="1.5"
                             stroke-linecap="round" stroke-linejoin="round" />
@@ -110,8 +110,7 @@
                 <div class="pf-icon-center">
                     <svg viewBox="0 0 40 40" fill="none">
                         <circle cx="20" cy="20" r="14" stroke="rgba(37,99,235,0.6)" stroke-width="1.5" />
-                        <circle cx="20" cy="20" r="8" stroke="rgba(37,99,235,0.25)"
-                            stroke-width="1" />
+                        <circle cx="20" cy="20" r="8" stroke="rgba(37,99,235,0.25)" stroke-width="1" />
                         <path d="M20 12 L20 20 L26 24" stroke="rgba(37,99,235,0.9)" stroke-width="1.5"
                             stroke-linecap="round" stroke-linejoin="round" />
                         <circle cx="20" cy="20" r="1.5" fill="rgba(37,99,235,0.8)" />
@@ -184,6 +183,62 @@
         </div>
     </div>
 
+
+    {{-- FEATURED: OMNIASSIST (light panel) --}}
+    <div class="product-featured light" id="omniassist" data-category="communication">
+        <div class="pf-visual" style="order:-1;">
+            <div class="pf-visual-inner">
+                <div class="pf-visual-ring"></div>
+                <div class="pf-visual-ring"></div>
+                <div class="pf-visual-ring"></div>
+                <div class="pf-icon-center">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        {{-- Central customer --}}
+                        <circle cx="20" cy="14" r="5" stroke="rgba(37,99,235,0.9)"
+                            stroke-width="1.5" />
+                        <path d="M11 30 C11 23 15 21 20 21 C25 21 29 23 29 30" stroke="rgba(37,99,235,0.7)"
+                            stroke-width="1.5" stroke-linecap="round" />
+                        {{-- Channel nodes --}}
+                        <circle cx="6" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)"
+                            stroke-width="1.2" />
+                        <circle cx="34" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)"
+                            stroke-width="1.2" />
+                        <circle cx="6" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)"
+                            stroke-width="1.2" />
+                        <circle cx="34" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)"
+                            stroke-width="1.2" />
+                        {{-- Connectors --}}
+                        <path d="M8 10 L15 12 M32 10 L25 12 M8 30 L12 26 M32 30 L28 26" stroke="rgba(37,99,235,0.3)"
+                            stroke-width="1" stroke-linecap="round" />
+                    </svg>
+                </div>
+            </div>
+            <div class="pf-product-num">04</div>
+        </div>
+
+        <div class="pf-content">
+            <div class="pf-tag">CRM · Customer Relationship Management</div>
+            <h2 class="pf-name">Omni<span>Assist</span></h2>
+            <p class="pf-tagline">Every Customer Interaction. One Intelligent Platform.</p>
+            <p class="pf-desc">OmniAssist is a modern CRM platform designed to help businesses manage
+                customer interactions, streamline communication and enhance service delivery. Customer
+                registration, verification, multichannel communication and complaint management come
+                together in one place.</p>
+            <ul class="pf-features">
+                <li>Customer registration & verification</li>
+                <li>Calls, email, SMS & WhatsApp in one place</li>
+                <li>Complaint register linked to your website</li>
+                <li>Online complaint submission by customers</li>
+                <li>Automatic capture, assignment & resolution tracking</li>
+            </ul>
+            <div class="pf-actions">
+                <a href="#contact" class="btn-pf-primary">Request a Demo</a>
+                <a href="#contact" class="btn-pf-ghost">Learn more →</a>
+            </div>
+        </div>
+    </div>
+
+
     {{-- COMPACT GRID — remaining 4 products --}}
     <section class="products-compact">
         <div class="compact-header reveal">
@@ -195,7 +250,7 @@
             <!-- NissiFlow -->
             <a href="#contact" class="compact-card reveal" id="flow" data-category="operations">
                 <div class="cc-top">
-                    <div class="cc-num">04</div>
+                    <div class="cc-num">05</div>
                     <div class="cc-status live">Live</div>
                 </div>
                 <div class="cc-icon">
@@ -221,7 +276,7 @@
             <!-- NissiVwork -->
             <a href="#contact" class="compact-card reveal r1" id="vwork" data-category="workforce">
                 <div class="cc-top">
-                    <div class="cc-num">05</div>
+                    <div class="cc-num">06</div>
                     <div class="cc-status live">Live</div>
                 </div>
                 <div class="cc-icon">
@@ -247,7 +302,7 @@
             <!-- NissiSMS -->
             <a href="#contact" class="compact-card reveal r2" id="sms" data-category="communication">
                 <div class="cc-top">
-                    <div class="cc-num">06</div>
+                    <div class="cc-num">07</div>
                     <div class="cc-status live">Live</div>
                 </div>
                 <div class="cc-icon">
@@ -280,7 +335,7 @@
                 <div style="display:grid; grid-template-columns: auto 1fr auto; gap: 48px; align-items: center;">
                     <div>
                         <div class="cc-top" style="margin-bottom:16px;">
-                            <div class="cc-num">07</div>
+                            <div class="cc-num">08</div>
                             <div class="cc-status live" style="margin-left:16px;">Live</div>
                         </div>
                         <div class="cc-icon">
@@ -417,6 +472,20 @@
                     <td>Communication</td>
                     <td>Email campaigns</td>
                     <td>Cloud (SaaS)</td>
+                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
+                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></td>
+                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
+                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></td>
+                </tr>
+                <tr>
+                    <td>OmniAssist</td>
+                    <td>Communication</td>
+                    <td>Customer-facing organisations</td>
+                    <td>Cloud</td>
                     <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
                                 <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
