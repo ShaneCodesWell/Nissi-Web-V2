@@ -1,7 +1,7 @@
 <!-- ── NAV ── -->
 <nav id="nav">
     <a href="{{ route('home') }}">
-        <img src="images/nissi-logo-colored.png" alt="Nissi Logo" class="w-40 h-10" />
+        <img src="images/Nissifiles/nissi-technologies-logo-4x-transparent.png" alt="Nissi Logo" class="w-32 h-10" />
     </a>
 
     <ul class="nav-links">
@@ -28,7 +28,7 @@
 <!-- Slide-in Drawer -->
 <div class="nav-drawer" id="navDrawer">
     <div class="nav-drawer-header">
-        <img src="images/nissi-logo-colored.png" alt="Nissi Logo" class="w-32 h-8" />
+        <img src="images/Nissifiles/nissi-technologies-logo-4x-transparent.png" alt="Nissi Logo" class="w-28 h-8" />
         <button class="nav-drawer-close" id="navClose" aria-label="Close menu">
             <span></span>
             <span></span>

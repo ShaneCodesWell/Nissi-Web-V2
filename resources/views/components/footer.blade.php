@@ -3,7 +3,8 @@
     <div class="footer-grid">
         <div>
             <!-- <span class="ft-logo">Nissi<span>.</span></span> -->
-            <img src="images/nissi-logo-white.png" alt="nissi logo white" class="w-40 h-10" />
+            <img src="images/Nissifiles/nissi-technologies-logo-4x-transparent.png" alt="nissi logo white"
+                class="w-35 h-10" />
             <p class="ft-tagline">
                 Forward-thinking IT solutions for businesses that refuse to fall
                 behind.
