@@ -55,8 +55,103 @@
     </div>
 
 
-    {{-- FEATURED: NISSI POS  (dark panel) --}}
-    <div class="product-featured dark" id="pos" data-category="operations">
+    {{-- FEATURED: OMNIASSIST (light panel) --}}
+    <div class="product-featured light" id="omniassist" data-category="communication">
+        <div class="pf-visual" style="order:-1;">
+            <div class="pf-visual-inner">
+                <div class="pf-visual-ring"></div>
+                <div class="pf-visual-ring"></div>
+                <div class="pf-visual-ring"></div>
+                <div class="pf-icon-center">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="14" r="5" stroke="rgba(37,99,235,0.9)" stroke-width="1.5" />
+                        <path d="M11 30 C11 23 15 21 20 21 C25 21 29 23 29 30" stroke="rgba(37,99,235,0.7)"
+                            stroke-width="1.5" stroke-linecap="round" />
+                        <circle cx="6" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                        <circle cx="34" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                        <circle cx="6" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                        <circle cx="34" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                        <path d="M8 10 L15 12 M32 10 L25 12 M8 30 L12 26 M32 30 L28 26" stroke="rgba(37,99,235,0.3)"
+                            stroke-width="1" stroke-linecap="round" />
+                    </svg>
+                </div>
+            </div>
+            <div class="pf-product-num">01</div>
+        </div>
+
+        <div class="pf-content">
+            <div class="pf-tag">CRM · Customer Relationship Management</div>
+            <h2 class="pf-name">Omni<span>Assist</span></h2>
+            <p class="pf-tagline">Every Customer Interaction. One Intelligent Platform.</p>
+            <p class="pf-desc">OmniAssist is a modern CRM platform designed to help businesses manage
+                customer interactions, streamline communication and enhance service delivery. Customer
+                registration, verification, multichannel communication and complaint management come
+                together in one place.</p>
+            <ul class="pf-features">
+                <li>Customer registration & verification</li>
+                <li>Calls, email, SMS & WhatsApp in one place</li>
+                <li>Complaint register linked to your website</li>
+                <li>Online complaint submission by customers</li>
+                <li>Automatic capture, assignment & resolution tracking</li>
+            </ul>
+            <div class="pf-actions">
+                <a href="#contact" class="btn-pf-primary">Request a Demo</a>
+                <a href="#contact" class="btn-pf-ghost">Learn more →</a>
+            </div>
+        </div>
+    </div>
+
+    {{-- FEATURED: NISSI SMS (dark panel) --}}
+    <div class="product-featured dark" id="sms" data-category="communication">
+        <div class="pf-content">
+            <div class="pf-tag">Bulk Messaging · Communication</div>
+            <h2 class="pf-name">Nissi <span>SMS</span></h2>
+            <p class="pf-tagline">Reach Thousands Instantly. Engage Effectively.</p>
+            <p class="pf-desc">Nissi SMS is a powerful bulk messaging platform designed to help
+                businesses communicate with customers quickly, reliably and affordably. Whether
+                you're sending promotional campaigns, important business announcements or
+                customer notifications, Nissi SMS makes it easy to reach your audience at scale.</p>
+            <ul class="pf-features">
+                <li>Bulk SMS campaigns for thousands of recipients</li>
+                <li>Fast and reliable message delivery</li>
+                <li>Customer alerts, updates and notifications</li>
+                <li>Delivery tracking and campaign analytics</li>
+                <li>Trusted messaging infrastructure through Arkesel and Npontu</li>
+            </ul>
+            <div class="pf-actions">
+                <a href="#contact" class="btn-pf-primary">Request a Demo</a>
+                <a href="#contact" class="btn-pf-ghost">Learn more →</a>
+            </div>
+        </div>
+
+        <div class="pf-visual">
+            <div class="pf-visual-inner">
+                <div class="pf-visual-ring"></div>
+                <div class="pf-visual-ring"></div>
+                <div class="pf-visual-ring"></div>
+                <div class="pf-icon-center">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <rect x="4" y="8" width="32" height="23" rx="4" stroke="rgba(37,99,235,0.8)"
+                            stroke-width="1.5" />
+                        <path d="M12 31 L8 36 L8 30" stroke="rgba(37,99,235,0.6)" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M11 16 H29 M11 21 H25" stroke="rgba(37,99,235,0.6)" stroke-width="1.5"
+                            stroke-linecap="round" />
+                        <path d="M11 26 H20" stroke="rgba(37,99,235,0.4)" stroke-width="1.5"
+                            stroke-linecap="round" />
+                        <circle cx="31" cy="9" r="5" fill="rgba(37,99,235,0.15)"
+                            stroke="rgba(37,99,235,0.8)" stroke-width="1.2" />
+                        <path d="M29 9 L30.5 10.5 L33 7.5" stroke="rgba(37,99,235,0.9)" stroke-width="1.2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+            <div class="pf-product-num">02</div>
+        </div>
+    </div>
+
+    {{-- FEATURED: NISSI POS (light panel) --}}
+    <div class="product-featured light" id="pos" data-category="operations">
         <div class="pf-content">
             <div class="pf-tag">Point of Sale · Operations</div>
             <h2 class="pf-name">Nissi <span>POS</span></h2>
@@ -76,6 +171,7 @@
                 <a href="#contact" class="btn-pf-ghost">Learn more →</a>
             </div>
         </div>
+
         <div class="pf-visual">
             <div class="pf-visual-inner">
                 <div class="pf-visual-ring"></div>
@@ -87,20 +183,20 @@
                             stroke-width="1.5" />
                         <rect x="9" y="13" width="22" height="12" rx="1" stroke="rgba(37,99,235,0.4)"
                             stroke-width="1" />
-                        <line x1="4" y1="30" x2="36" y2="30" stroke="rgba(37,99,235,0.3)"
-                            stroke-width="1" />
-                        <line x1="15" y1="36" x2="25" y2="36" stroke="rgba(37,99,235,0.5)"
-                            stroke-width="1.5" stroke-linecap="round" />
+                        <line x1="4" y1="30" x2="36" y2="30"
+                            stroke="rgba(37,99,235,0.3)" stroke-width="1" />
+                        <line x1="15" y1="36" x2="25" y2="36"
+                            stroke="rgba(37,99,235,0.5)" stroke-width="1.5" stroke-linecap="round" />
                         <path d="M13 19 L17 23 L25 15" stroke="rgba(37,99,235,0.9)" stroke-width="1.5"
                             stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
                 </div>
             </div>
-            <div class="pf-product-num">01</div>
+            <div class="pf-product-num">03</div>
         </div>
     </div>
 
-    {{-- FEATURED: NISSI CLOCKIN  (light panel) --}}
+    {{-- FEATURED: NISSI CLOCKIN (light panel) --}}
     <div class="product-featured light" id="clockin" data-category="workforce">
         <div class="pf-visual" style="order:-1;">
             <div class="pf-visual-inner">
@@ -109,16 +205,19 @@
                 <div class="pf-visual-ring"></div>
                 <div class="pf-icon-center">
                     <svg viewBox="0 0 40 40" fill="none">
-                        <circle cx="20" cy="20" r="14" stroke="rgba(37,99,235,0.6)" stroke-width="1.5" />
-                        <circle cx="20" cy="20" r="8" stroke="rgba(37,99,235,0.25)" stroke-width="1" />
+                        <circle cx="20" cy="20" r="14" stroke="rgba(37,99,235,0.6)"
+                            stroke-width="1.5" />
+                        <circle cx="20" cy="20" r="8" stroke="rgba(37,99,235,0.25)"
+                            stroke-width="1" />
                         <path d="M20 12 L20 20 L26 24" stroke="rgba(37,99,235,0.9)" stroke-width="1.5"
                             stroke-linecap="round" stroke-linejoin="round" />
                         <circle cx="20" cy="20" r="1.5" fill="rgba(37,99,235,0.8)" />
                     </svg>
                 </div>
             </div>
-            <div class="pf-product-num">02</div>
+            <div class="pf-product-num">04</div>
         </div>
+
         <div class="pf-content">
             <div class="pf-tag">Attendance · Workforce</div>
             <h2 class="pf-name">Nissi <span>ClockIn</span></h2>
@@ -132,104 +231,6 @@
                 <li>Automated timesheets & reports</li>
                 <li>Payroll-ready data exports</li>
                 <li>Real-time attendance dashboard</li>
-            </ul>
-            <div class="pf-actions">
-                <a href="#contact" class="btn-pf-primary">Request a Demo</a>
-                <a href="#contact" class="btn-pf-ghost">Learn more →</a>
-            </div>
-        </div>
-    </div>
-
-    {{-- FEATURED: NISSI VLOG  (dark panel) --}}
-    <div class="product-featured dark" id="vlog" data-category="operations">
-        <div class="pf-content">
-            <div class="pf-tag">Visitor Management · Operations</div>
-            <h2 class="pf-name">Nissi <span>Vlog</span></h2>
-            <p class="pf-tagline">Seamless Check-In. Safer Premises.</p>
-            <p class="pf-desc">Welcome your visitors with a smooth, secure, and professional check-in experience. Our
-                Smart Visitor Log System is designed to enhance your front desk operations, increase security, and
-                maintain a complete digital log of all guest activity — without the paperwork.</p>
-            <ul class="pf-features">
-                <li>Digital visitor registration & badge printing</li>
-                <li>Pre-registration & host notification</li>
-                <li>Full visitor history & audit trail</li>
-                <li>NDA & document signing at check-in</li>
-                <li>Emergency evacuation roll call</li>
-            </ul>
-            <div class="pf-actions">
-                <a href="#contact" class="btn-pf-primary">Request a Demo</a>
-                <a href="#contact" class="btn-pf-ghost">Learn more →</a>
-            </div>
-        </div>
-        <div class="pf-visual">
-            <div class="pf-visual-inner">
-                <div class="pf-visual-ring"></div>
-                <div class="pf-visual-ring"></div>
-                <div class="pf-visual-ring"></div>
-                <div class="pf-icon-center">
-                    <svg viewBox="0 0 40 40" fill="none">
-                        <path d="M8 36 L8 18 L20 8 L32 18 L32 36 Z" stroke="rgba(37,99,235,0.6)" stroke-width="1.5"
-                            fill="none" />
-                        <rect x="14" y="24" width="12" height="12" stroke="rgba(37,99,235,0.9)"
-                            stroke-width="1.5" fill="none" />
-                        <circle cx="20" cy="18" r="3" stroke="rgba(37,99,235,0.5)"
-                            stroke-width="1.5" />
-                        <path d="M17 30 L17 28 M23 30 L23 28" stroke="rgba(37,99,235,0.4)" stroke-width="1"
-                            stroke-linecap="round" />
-                    </svg>
-                </div>
-            </div>
-            <div class="pf-product-num">03</div>
-        </div>
-    </div>
-
-
-    {{-- FEATURED: OMNIASSIST (light panel) --}}
-    <div class="product-featured light" id="omniassist" data-category="communication">
-        <div class="pf-visual" style="order:-1;">
-            <div class="pf-visual-inner">
-                <div class="pf-visual-ring"></div>
-                <div class="pf-visual-ring"></div>
-                <div class="pf-visual-ring"></div>
-                <div class="pf-icon-center">
-                    <svg viewBox="0 0 40 40" fill="none">
-                        {{-- Central customer --}}
-                        <circle cx="20" cy="14" r="5" stroke="rgba(37,99,235,0.9)"
-                            stroke-width="1.5" />
-                        <path d="M11 30 C11 23 15 21 20 21 C25 21 29 23 29 30" stroke="rgba(37,99,235,0.7)"
-                            stroke-width="1.5" stroke-linecap="round" />
-                        {{-- Channel nodes --}}
-                        <circle cx="6" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)"
-                            stroke-width="1.2" />
-                        <circle cx="34" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)"
-                            stroke-width="1.2" />
-                        <circle cx="6" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)"
-                            stroke-width="1.2" />
-                        <circle cx="34" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)"
-                            stroke-width="1.2" />
-                        {{-- Connectors --}}
-                        <path d="M8 10 L15 12 M32 10 L25 12 M8 30 L12 26 M32 30 L28 26" stroke="rgba(37,99,235,0.3)"
-                            stroke-width="1" stroke-linecap="round" />
-                    </svg>
-                </div>
-            </div>
-            <div class="pf-product-num">04</div>
-        </div>
-
-        <div class="pf-content">
-            <div class="pf-tag">CRM · Customer Relationship Management</div>
-            <h2 class="pf-name">Omni<span>Assist</span></h2>
-            <p class="pf-tagline">Every Customer Interaction. One Intelligent Platform.</p>
-            <p class="pf-desc">OmniAssist is a modern CRM platform designed to help businesses manage
-                customer interactions, streamline communication and enhance service delivery. Customer
-                registration, verification, multichannel communication and complaint management come
-                together in one place.</p>
-            <ul class="pf-features">
-                <li>Customer registration & verification</li>
-                <li>Calls, email, SMS & WhatsApp in one place</li>
-                <li>Complaint register linked to your website</li>
-                <li>Online complaint submission by customers</li>
-                <li>Automatic capture, assignment & resolution tracking</li>
             </ul>
             <div class="pf-actions">
                 <a href="#contact" class="btn-pf-primary">Request a Demo</a>
@@ -299,33 +300,29 @@
                 <span class="cc-link">Request a demo →</span>
             </a>
 
-            <!-- NissiSMS -->
-            <a href="#contact" class="compact-card reveal r2" id="sms" data-category="communication">
+            <!-- NissiVlog -->
+            <a href="#contact" class="compact-card reveal r2" id="vlog" data-category="operations">
                 <div class="cc-top">
                     <div class="cc-num">07</div>
                     <div class="cc-status live">Live</div>
                 </div>
                 <div class="cc-icon">
                     <svg viewBox="0 0 40 40" fill="none">
-                        <rect x="4" y="10" width="28" height="20" rx="3" stroke="rgba(37,99,235,0.6)"
+                        <path d="M8 36 L8 18 L20 8 L32 18 L32 36 Z" stroke="rgba(37,99,235,0.6)" stroke-width="1.5"
+                            fill="none" />
+                        <rect x="14" y="24" width="12" height="12" stroke="rgba(37,99,235,0.9)"
+                            stroke-width="1.5" fill="none" />
+                        <circle cx="20" cy="18" r="3" stroke="rgba(37,99,235,0.5)"
                             stroke-width="1.5" />
-                        <path d="M4 26 L2 34 L12 30" stroke="rgba(37,99,235,0.5)" stroke-width="1.5"
-                            stroke-linecap="round" stroke-linejoin="round" />
-                        <line x1="10" y1="17" x2="26" y2="17"
-                            stroke="rgba(37,99,235,0.3)" stroke-width="1" stroke-linecap="round" />
-                        <line x1="10" y1="22" x2="21" y2="22"
-                            stroke="rgba(37,99,235,0.2)" stroke-width="1" stroke-linecap="round" />
-                        <circle cx="34" cy="13" r="5" fill="rgba(37,99,235,0.1)"
-                            stroke="rgba(37,99,235,0.5)" stroke-width="1.5" />
-                        <path d="M32 13 L33.5 14.5 L36 11.5" stroke="rgba(37,99,235,0.8)" stroke-width="1.2"
-                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M17 30 L17 28 M23 30 L23 28" stroke="rgba(37,99,235,0.4)" stroke-width="1"
+                            stroke-linecap="round" />
                     </svg>
                 </div>
-                <h3 class="cc-name">Nissi <span>SMS</span></h3>
-                <p class="cc-tagline">Reach Thousands Instantly. Engage Effectively.</p>
-                <p class="cc-desc">Connect with your customers in real-time through fast, reliable, and affordable Bulk
-                    SMS. Powered by trusted partners Arkesel and Npontu — your messages are delivered instantly and
-                    securely, with full analytics.</p>
+                <h3 class="cc-name">Nissi <span>Vlog</span></h3>
+                <p class="cc-tagline">Seamless Check-In. Safer Premises.</p>
+                <p class="cc-desc">Welcome your visitors with a smooth, secure, and professional check-in experience.
+                    Our Smart Visitor Log System is designed to enhance your front desk operations, increase security,
+                    and maintain a complete digital log of all guest activity — without the paperwork.</p>
                 <span class="cc-link">Request a demo →</span>
             </a>
 
@@ -390,6 +387,34 @@
             </thead>
             <tbody>
                 <tr>
+                    <td>OmniAssist</td>
+                    <td>Communication</td>
+                    <td>Customer-facing organisations</td>
+                    <td>Cloud</td>
+                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
+                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></td>
+                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
+                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></td>
+                </tr>
+                <tr>
+                    <td>Nissi SMS</td>
+                    <td>Communication</td>
+                    <td>Marketing & alerts</td>
+                    <td>Cloud (SaaS)</td>
+                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
+                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></td>
+                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
+                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg></span></td>
+                </tr>
+                <tr>
                     <td>Nissi POS</td>
                     <td>Operations</td>
                     <td>Retail & hospitality</td>
@@ -408,20 +433,6 @@
                     <td>Workforce</td>
                     <td>All business sizes</td>
                     <td>Cloud</td>
-                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
-                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg></span></td>
-                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
-                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg></span></td>
-                </tr>
-                <tr>
-                    <td>Nissi Vlog</td>
-                    <td>Operations</td>
-                    <td>Corporate offices</td>
-                    <td>Cloud + Kiosk</td>
                     <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
                                 <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
@@ -454,10 +465,10 @@
                             </svg></span></td>
                 </tr>
                 <tr>
-                    <td>Nissi SMS</td>
-                    <td>Communication</td>
-                    <td>Marketing & alerts</td>
-                    <td>Cloud (SaaS)</td>
+                    <td>Nissi Vlog</td>
+                    <td>Operations</td>
+                    <td>Corporate offices</td>
+                    <td>Cloud + Kiosk</td>
                     <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
                                 <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
                                     stroke-linejoin="round" />
@@ -481,21 +492,8 @@
                                     stroke-linejoin="round" />
                             </svg></span></td>
                 </tr>
-                <tr>
-                    <td>OmniAssist</td>
-                    <td>Communication</td>
-                    <td>Customer-facing organisations</td>
-                    <td>Cloud</td>
-                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
-                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg></span></td>
-                    <td><span class="comp-check"><svg viewBox="0 0 10 10" fill="none">
-                                <path d="M2 5L4 7L8 3" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg></span></td>
-                </tr>
             </tbody>
+
         </table>
     </section>
 
