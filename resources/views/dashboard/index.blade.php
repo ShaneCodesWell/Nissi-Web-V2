@@ -266,11 +266,98 @@
 
         <div class="products-grid">
 
-            <!-- NISSI POS -->
+            <!-- OMNIASSIST -->
             <div class="product-card reveal">
                 <div class="product-card-inner">
                     <div class="product-top">
                         <div class="product-badge">01</div>
+                        <div class="product-tag">CRM</div>
+                    </div>
+                    <div class="product-icon-wrap">
+                        <svg viewBox="-4 -4 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="14" r="5" stroke="rgba(37,99,235,0.9)" stroke-width="1.5" />
+                            <path d="M11 30 C11 23 15 21 20 21 C25 21 29 23 29 30" stroke="rgba(37,99,235,0.7)"
+                                stroke-width="1.5" stroke-linecap="round" />
+                            <circle cx="6" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                            <circle cx="34" cy="8" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                            <circle cx="6" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                            <circle cx="34" cy="32" r="2.5" stroke="rgba(37,99,235,0.5)" stroke-width="1.2" />
+                            <path d="M8 10 L15 12 M32 10 L25 12 M8 30 L12 26 M32 30 L28 26"
+                                stroke="rgba(37,99,235,0.3)" stroke-width="1" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="product-name">Omni<span>Assist</span></h3>
+                    <p class="product-desc">
+                        A modern CRM platform that helps businesses manage customer interactions, streamline
+                        communication and enhance service delivery — with registration, verification and
+                        complaint management in one place.
+                    </p>
+                    <ul class="product-features">
+                        <li>Customer registration & verification</li>
+                        <li>Calls, email, SMS & WhatsApp in one place</li>
+                        <li>Online complaint submission</li>
+                        <li>Assignment & resolution tracking</li>
+                    </ul>
+                    <a href="{{ route('products') }}#omniassist" class="product-link">
+                        <span>Learn more</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- NISSI SMS -->
+            <div class="product-card product-card--featured reveal r1">
+                <div class="product-card-inner">
+                    <div class="product-top">
+                        <div class="product-badge">02</div>
+                        <div class="product-tag product-tag--featured">Featured</div>
+                    </div>
+                    <div class="product-icon-wrap">
+                        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="12" width="34" height="24" rx="4"
+                                stroke="rgba(37,99,235,0.6)" stroke-width="1.5" />
+                            <path d="M8 32 L4 40 L16 36" stroke="rgba(37,99,235,0.5)" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="15" y1="20" x2="35" y2="20"
+                                stroke="rgba(37,99,235,0.35)" stroke-width="1" stroke-linecap="round" />
+                            <line x1="15" y1="25" x2="30" y2="25"
+                                stroke="rgba(37,99,235,0.25)" stroke-width="1" stroke-linecap="round" />
+                            <circle cx="44" cy="16" r="8" fill="rgba(37,99,235,0.1)"
+                                stroke="rgba(37,99,235,0.5)" stroke-width="1.5" />
+                            <path d="M41 16 L43 18 L47 13" stroke="rgba(37,99,235,0.8)" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="product-name">Nissi <span>SMS</span></h3>
+                    <p class="product-desc">
+                        Connect with your customers in real-time through fast, reliable, and affordable Bulk SMS —
+                        powered by trusted telco partners. Your messages are delivered instantly, securely,
+                        and tracked end-to-end.
+                    </p>
+                    <ul class="product-features">
+                        <li>Bulk SMS broadcasting</li>
+                        <li>Scheduled & automated sends</li>
+                        <li>Delivery tracking & campaign analytics</li>
+                        <li>API integration ready</li>
+                    </ul>
+                    <a href="{{ route('products') }}#sms" class="product-link">
+                        <span>Learn more</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- NISSI POS -->
+            <div class="product-card reveal r2">
+                <div class="product-card-inner">
+                    <div class="product-top">
+                        <div class="product-badge">03</div>
                         <div class="product-tag">Point of Sale</div>
                     </div>
                     <div class="product-icon-wrap">
@@ -299,94 +386,7 @@
                         <li>Sales & revenue reporting</li>
                         <li>Receipt printing & digital billing</li>
                     </ul>
-                    <a href="{{ route('products') }}" class="product-link">
-                        <span>Learn more</span>
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"
-                                stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- NISSI CLOCKIN -->
-            <div class="product-card product-card--featured reveal r1">
-                <div class="product-card-inner">
-                    <div class="product-top">
-                        <div class="product-badge">02</div>
-                        <div class="product-tag product-tag--featured">Featured</div>
-                    </div>
-                    <div class="product-icon-wrap">
-                        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="28" cy="28" r="18" stroke="rgba(37,99,235,0.5)"
-                                stroke-width="1.5" />
-                            <circle cx="28" cy="28" r="11" stroke="rgba(37,99,235,0.25)"
-                                stroke-width="1" />
-                            <path d="M28 18 L28 28 L35 33" stroke="rgba(37,99,235,0.9)" stroke-width="1.5"
-                                stroke-linecap="round" stroke-linejoin="round" />
-                            <circle cx="28" cy="28" r="2" fill="rgba(37,99,235,0.8)" />
-                            <path d="M20 10 L18 7 M36 10 L38 7" stroke="rgba(37,99,235,0.4)" stroke-width="1.5"
-                                stroke-linecap="round" />
-                        </svg>
-                    </div>
-                    <h3 class="product-name">Nissi <span>ClockIn</span></h3>
-                    <p class="product-desc">
-                        A modern, efficient solution designed to simplify attendance management. Whether you're a small
-                        business or large enterprise, track staff timekeeping with precision — biometric-ready and
-                        GPS-enabled.
-                    </p>
-                    <ul class="product-features">
-                        <li>Biometric & PIN clock-in</li>
-                        <li>GPS location verification</li>
-                        <li>Automated timesheets</li>
-                        <li>Payroll-ready exports</li>
-                    </ul>
-                    <a href="{{ route('products') }}" class="product-link">
-                        <span>Learn more</span>
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"
-                                stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- NISSI SMS -->
-            <div class="product-card reveal r2">
-                <div class="product-card-inner">
-                    <div class="product-top">
-                        <div class="product-badge">03</div>
-                        <div class="product-tag">Messaging</div>
-                    </div>
-                    <div class="product-icon-wrap">
-                        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="8" y="12" width="34" height="24" rx="4"
-                                stroke="rgba(37,99,235,0.6)" stroke-width="1.5" />
-                            <path d="M8 32 L4 40 L16 36" stroke="rgba(37,99,235,0.5)" stroke-width="1.5"
-                                stroke-linecap="round" stroke-linejoin="round" />
-                            <line x1="15" y1="20" x2="35" y2="20"
-                                stroke="rgba(37,99,235,0.35)" stroke-width="1" stroke-linecap="round" />
-                            <line x1="15" y1="25" x2="30" y2="25"
-                                stroke="rgba(37,99,235,0.25)" stroke-width="1" stroke-linecap="round" />
-                            <circle cx="44" cy="16" r="8" fill="rgba(37,99,235,0.1)"
-                                stroke="rgba(37,99,235,0.5)" stroke-width="1.5" />
-                            <path d="M41 16 L43 18 L47 13" stroke="rgba(37,99,235,0.8)" stroke-width="1.5"
-                                stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="product-name">Nissi <span>SMS</span></h3>
-                    <p class="product-desc">
-                        Connect with your customers in real-time through fast, reliable, and affordable Bulk SMS —
-                        powered by trusted telco partners. Your messages are delivered instantly, securely,
-                        and tracked end-to-end.
-                    </p>
-                    <ul class="product-features">
-                        <li>Bulk SMS broadcasting</li>
-                        <li>Scheduled & automated sends</li>
-                        <li>Delivery & open analytics</li>
-                        <li>API integration ready</li>
-                    </ul>
-                    <a href="{{ route('products') }}" class="product-link">
+                    <a href="{{ route('products') }}#pos" class="product-link">
                         <span>Learn more</span>
                         <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                             <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5"
