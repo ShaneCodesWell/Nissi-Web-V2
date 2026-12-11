@@ -26,7 +26,7 @@
             {{-- This section --}}
             <div class="hero-card">
                 <div class="hero-stat">
-                    <div class="hero-stat-n">2<sup>+</sup></div>
+                    <div class="hero-stat-n">20<sup>+</sup></div>
                     <div class="hero-stat-l">Companies served</div>
                 </div>
                 <div class="hero-stat">
@@ -98,7 +98,7 @@
             </p>
             <div class="metric-grid reveal r2">
                 <div class="metric">
-                    <div class="metric-n">2<sup>+</sup></div>
+                    <div class="metric-n">20<sup>+</sup></div>
                     <div class="metric-l">Companies served</div>
                 </div>
                 <div class="metric">
