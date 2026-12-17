@@ -537,7 +537,7 @@
         </div>
         <div class="testi-right reveal r1">
             <div class="testi-box">
-                <div class="testi-box-n">2<sup>+</sup></div>
+                <div class="testi-box-n">20<sup>+</sup></div>
                 <div class="testi-box-l">Companies transformed</div>
             </div>
             <div class="testi-box">
